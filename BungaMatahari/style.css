@@ -1,0 +1,46 @@
+
+.hero {
+    background: url('aset/hero.jpg') no-repeat center center;
+    background-size: cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.hero h1{
+    margin-bottom: 30px;
+    font-weight: bolder;
+    color: rgb(60, 170, 190, 100);
+}
+
+.hero p{
+    margin-bottom: 40px;
+}
+
+.hero a{
+    margin-bottom: 70px;
+    background-color: rgb(60, 170, 190, 100);
+    border-radius: 50px
+}
+
+.about-section img {
+    max-width: 100px;
+    margin-right: 20px;
+}
+
+.row{
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.testimonial .carousel-item {
+    text-align: center;
+    
+}
+
+.activity-section img {
+    max-width: 100%;
+    height: auto;
+}

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perguruan Bulan Matahari</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero {
+            background: url('aset/hero.jpg') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        .navbar {
+            background-color: #000 !important; /* Black background */
+        }
+        .navbar-brand {
+            display: flex;
+            align-items: center;
+        }
+        .navbar-brand img {
+            height: 50px; /* Adjusted logo size */
+            margin-right: 10px;
+        }
+        .navbar-nav {
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .about-section, .activity-section, .testimonial {
+            background-color: #f8f9fa;
+            padding: 70px 0; /* Increased padding */
+        }
+        .card img {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px; /* Rounded corners */
+        }
+        .card {
+            transition: transform 0.2s, box-shadow 0.2s; /* Animation on hover */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow effect */
+        }
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Enhanced shadow on hover */
+        }
+        footer {
+            background-color: #343a40;
+        }
+        .social-icons a {
+            color: white;
+            margin: 0 10px;
+            font-size: 1.5rem;
+        }
+        .btn-primary {
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="aset/logo.jpg" alt="Logo"> Perguruan Bulan Matahari
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto"> <!-- Centered navbar items -->
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="text-center">
+            <h1>PERGURUAN <br>BULAN MATAHARI</h1>
+            <p>Jiwa - Raga - Keseimbangan untuk Promosi Budaya</p>
+            <a href="#about" class=" btn btn-primary btn-lg">Get Started</a>
+        </div>
+    </div>
+
+    <section id="about" class="about-section">
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-md-3">
+                    <img src="aset/logo.jpg" width="100px" alt="Logo">
+                </div>
+                <div class="col-md-9">
+                    <h2>About Us</h2>
+                    <p>Perguruan Bulan Matahari adalah komunitas seni bela diri yang didirikan dengan tujuan untuk melestarikan nilai-nilai tradisional budaya melalui filosofi dan latihan Kungfu. Kami percaya bahwa seni bela diri bukan hanya tentang kekuatan fisik, tetapi juga tentang pengembangan jiwa dan pikiran untuk mencapai keseimbangan dalam hidup.</p>
+                    <p>Dengan pendekatan holistik, kami mengajarkan disiplin, ketahanan, dan keterampilan bela diri yang berakar pada kebijaksanaan Timur. Bersama-sama, kita menjaga tradisi sambil menciptakan masa depan yang harmonis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonial">
+        <div class="container">
+            <h2 class="text-center">Testimonials</h2>
+            <div class="row justify-content-center"> <!-- Centered cards -->
+                <div class="col-md-5">
+                    <div class="card h-100">
+                        <img src="aset/Wing Chun Kung Fu.jpeg" class="card-img-top" alt="Testimonial 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Wing Chun</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="card h-100">
+                        <img src="aset/phibu.jpeg" class="card-img-top" alt="Testimonial 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Phibu</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="activities" class="activity-section">
+        <div class="container">
+            <h2 class="text-center">Aktivitas dan Acara</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="aset/WhatsApp Image 2024-12-13 at 12.41.08_49c68b29.jpg" alt="Activity" class="img-fluid">
+                </div>
+                <div class="col-md-6">
+                    <p>Deskripsi oleh komunitas ini.</p>
+                    <p>Komunitas Bulan Matahari Kungfu adalah sebuah kelompok yang terdiri dari individu-individu yang memiliki minat dan dedikasi tinggi terhadap seni bela diri Kungfu. Berdiri dengan semangat untuk mengajarkan dan melestarikan seni bela diri tradisional Tiongkok, komunitas ini berfokus pada pengembangan fisik, mental, dan spiritual anggotanya melalui latihan yang terstruktur dan filosofi yang mendalam.</p>
+                    <p>Dalam komunitas Bulan Matahari, setiap anggota diberdayakan untuk mencapai potensi terbaik mereka baik dalam teknik Kungfu maupun dalam kehidupan sehari-hari. Melalui latihan yang intensif, mereka tidak hanya belajar gerakan-gerakan Kungfu yang lincah dan efektif, tetapi juga nilai-nilai seperti disiplin, kesabaran, rasa hormat, dan ketekunan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p>&copy; 2024 Perguruan Bulan Matahari. All rights reserved.</p>
+            <p>Follow us on: 
+                <span class="social-icons">
+                    <a href="#" class="fab fa-facebook"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                    <a href="#" class="fab fa-twitter"></a>
+                </span>
+            </p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
